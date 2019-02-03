@@ -38,6 +38,17 @@ It is unlikely that you will build a machine that works perfectly on the first t
 
 ![](https://user-images.githubusercontent.com/46948689/52175070-276c6800-27c4-11e9-91b1-54e9a5eaa85f.jpg)
 
+***
+
+# 2.MARBLE SORTING
+### Materials you will need:
+**The following littlebit components,used for the electronic part of the machine:**
+1 usb power,1 dimmer, 3 servo's,2 adhesive shoes,3 servo accesories, 1 split wire,1 synth speaker,2 mounting boards,1remote infrared trigger,1 arduino leonardo, 1mp3 player, 1 number+bit,
+# METAL SORTING
+### materials required:
+2pcs:30*30*1.5mm box section,500mm long.
+1pcs:30*30*1.5mm box section,470mm long.
+### Framing:
 
 
 
