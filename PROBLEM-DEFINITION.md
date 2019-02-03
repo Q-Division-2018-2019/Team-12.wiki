@@ -38,7 +38,6 @@
 |4)    | Time frame (speed sorting )  |
 |5)    | User Friendly ( Easy to use )|
 
-## 1.2 Prioritize the identified design objectives
 ### Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 |Objectives	|Affordable|	Compact|  User friendly |  Time frame |	Portable |  Total|
 |---------------|----------|-----------|----------------|-------------|----------|-------|
@@ -55,9 +54,7 @@
 4. Compact
 5. Time frame
 
-Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
-
-Problem definition version1.1    Design a portable colour sorting machine which is affordable, user friendly, compact and speed sorting capacity.
+_**Problem definition version1.1**_    Design a portable colour sorting machine which is affordable, user friendly, compact and speed sorting capacity.
 
 ##  1.2 Identify constraints
 1. Cost of the machine should not exceed Rs.3000.
@@ -66,7 +63,7 @@ Problem definition version1.1    Design a portable colour sorting machine which 
 4. It should sort 10 items per minute.
 5. It should sort 4 colours.
 
-Problem definition version1.2    Design a portable colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg, Dimensions of the machine should not exceed 30cm*26cm*35cm, which sorts 10 items per minute and 4 colours.
+_**Problem definition version1.2**_    Design a portable colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg, Dimensions of the machine should not exceed 30cm*26cm*35cm, which sorts 10 items per minute and 4 colours.
 
 
 ## 1.3 Establish functions
@@ -76,4 +73,4 @@ Problem definition version1.2    Design a portable colour sorting machine which 
 3. Counting the number of marbles of each colour.
 
 
-Problem definition version1.3    Design a colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg and Dimensions of the machine should not exceed 30cm*26cm*35cm, which sorts 10 items per minute and 4 colours. Which sorts colour and gives an indication of colour while sorting and count the number of marbles of each colour. 
+_**Problem definition version1.3**_   Design a colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg and Dimensions of the machine should not exceed 30cm*26cm*35cm, which sorts 10 items per minute and 4 colours. Which sorts colour and gives an indication of colour while sorting and count the number of marbles of each colour. 
