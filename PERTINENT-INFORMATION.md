@@ -85,3 +85,8 @@ the prototype consists of two DC motors ,two conveyor belt,a PIC anda color sens
 
 
 All we need for this arduino project is one color sensor (TCS3200) and two hobbyist servo motors ,which makes this project quite simple but yet very fun to build it .in the first place ,using the solidworks 3D modeling software I made the design of the color sorter and here's its working principle:
+
+***
+
+![4](https://user-images.githubusercontent.com/46928180/52175914-3574b580-27d1-11e9-8f8e-a6e939bda7d1.jpg)
+
