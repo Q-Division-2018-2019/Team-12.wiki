@@ -56,3 +56,14 @@
 3. User Friendly
 4. Compact
 5. Time frame
+
+Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
+
+Problem definition version1.1    Design a portable colour sorting machine which is affordable, user friendly, compact and speed sorting capacity.
+
+### 1.3 Identify constraints
+1. Cost of the machine should not exceed Rs.3000.
+2. Machine should not exceed 5kg.
+3. Dimensions of the machine should not exceed 30cm*26cm*35cm.
+4. It should sort 10 items per minute.
+5. It should sort 4 colours.
