@@ -59,7 +59,11 @@ framing is made from 20*20*3mm and 30*20*3mm angle iron.
 20*20*3mm parts are cut to length 470mm.same as the inner of the feets/stand.
 20*20*3mm parts are cut to length 720mm,both ends are cut to 22.5 degree angle.(angles in same direction,wider side is angled.)
 470mm long angle irons are tack weld between 720mm pieces with 100 mm interval.remeber to place 720mm long pieces mirrored,wider side in from both.
-first
+first one is placed 300mm from the lower end ,all other with 100mm distance to each.(100mm distance from the corner to same corner to another angle iron.)
+when all parts were tack weld on their right placemen,i tilted them to the 22.5(or 77.2, depends from the measuring side)degree angle.(remember to check that structure is right angled after you have tacked the first parts)
+angle iron is raised above the sides,it might be look neater if those would be placed lower,but there is a reason why i did it thios way.this can be seen at end.
+then i weld parts together .used 2mm rod and 70A current(can't say is scale in my welder accurate or not)
+cleaned the welds with angle grinder,and weld all parts together .after tack welds,make sure that everything is nice,then weld structure together.
 
 
 
