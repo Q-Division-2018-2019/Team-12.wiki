@@ -40,3 +40,19 @@
 |4)    | Time frame (speed sorting )  |
 |5)    | User Friendly ( Easy to use )|
 
+## 1.2 Prioritize the identified design objectives
+### Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
+|Objectives	|Affordable|	Compact|  User friendly |  Time frame |	Portable |  Total|
+|---------------|----------|-----------|----------------|-------------|----------|-------|
+|Affordable	|****	   |1	       |1	        |1	      |0	 |3      |
+|Compact	|0	   |****       |0	        |1	      |0	 |1      |
+|User friendly	|0	   |1	       |****	        |1	      |0	 |2      |
+|Time frame	|0	   |0	       |0	        |****         |0	 |0      |
+|Portable	|1	   |1	       |1	        |1	      |****	 |4      |
+
+### Rank the objectives in order of decreasing value of importance and the list is  
+1. Portable
+2. Affordable 
+3. User Friendly
+4. Compact
+5. Time frame
