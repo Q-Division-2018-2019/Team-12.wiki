@@ -34,7 +34,7 @@
 * ***
 
 * ,A few dozen "large" marbles, plastic or wooden beads from a craft store.A diameter of 12 mm or roughly1/2-inch works well.
-* It is unlikely that you will build a machine that works perfectly on the first try.In particular, some of the smaller marbles might roll too quickly across the grate while staying on the flat side of an side an craft stick,and never fall through one of the holes,so they wind up in the wrong up.There are multiple ways you could fix this.You can make the grate longer,to increase the odds that the small marbles will fall through a hole.You can tilt the craft sticks or put them on edge so the"flat" sides are not sitting horizontally,so the smaller marbles will always roll down towards the holes.You can put other craft stick pieces perpindcular to the rest of the grate to serve as obstacles,causing the marbles to bounce around as they roll down-again,increasing the odds that the small ones will fall throug the holes.Once youimproveyour grate,you should be able to build a machine that can perfectly sort the large and small marbles.it can also help if you pour the marbles into the machine slowly instead dumping them in all at once.
+* It is unlikely that you will build a machine that works perfectly on the first try.In particular, some of the smaller marbles might roll too quickly across the grate while staying on the flat side of an side an craft stick,and never fall through one of the holes,so they wind up in the wrong up.There are multiple ways you could fix this.You can make the grate longer,to increase the odds that the small marbles will fall through a hole.You can tilt the craft sticks or put them on edge so the"flat" sides are not sitting horizontally,so the smaller marbles will always roll down towards the holes.You can put other craft stick pieces peripendcular to the rest of the grate to serve as obstacles,causing the marbles to bounce around as they roll down-again,increasing the odds that the small ones will fall through the holes.Once you improve your grate,you should be able to build a machine that can perfectly sort the large and small marbles.it can also help if you pour the marbles into the machine slowly instead dumping them in all at once.
 
 * ![](https://user-images.githubusercontent.com/46948689/52175070-276c6800-27c4-11e9-91b1-54e9a5eaa85f.jpg)
 
@@ -43,7 +43,12 @@
 * # 2.MARBLE SORTING
 * ### Materials you will need:
 * **The following littlebit components,used for the electronic part of the machine:**
-* 1 usb power,1 dimmer, 3 servo's,2 adhesive shoes,3 servo accesories, 1 split wire,1 synth speaker,2 mounting boards,1remote infrared trigger,1 arduino leonardo, 1mp3 player, 1 number+bit,
+* 1 usb power,1 dimmer, 3 servo's,2 adhesive shoes,3 servo accesories, 1 split wire,1 synth speaker,2 mounting boards,1remote infrared trigger,1 arduino leonardo, 1mp3 player, 1 number+bit,1 wall wart power adapter,5 bitsnaps,3 wires, MDF wood 6mm,white cardboard 1mm, wooden marbles 25mm, colour sensor adafruit TCS34725,set ofM3 bolts and nuts and washers, set of M3 standoffs,glue
+Step 1 Heart of the machine
+ p
+The colour sensor is connected via 12C and the GND and 5volt VCC connections on the front of the arduino.
+12C is a very serial connection used for communication between the sensor and arduino
+## Step 2
 * # 3.METAL SORTING
 * ### materials required:
 * 2pcs:30*30*1.5mm box section,500mm long.
