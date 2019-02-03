@@ -45,10 +45,12 @@
 * **The following littlebit components,used for the electronic part of the machine:**
 * 1 usb power,1 dimmer, 3 servo's,2 adhesive shoes,3 servo accesories, 1 split wire,1 synth speaker,2 mounting boards,1remote infrared trigger,1 arduino leonardo, 1mp3 player, 1 number+bit,1 wall wart power adapter,5 bitsnaps,3 wires, MDF wood 6mm,white cardboard 1mm, wooden marbles 25mm, colour sensor adafruit TCS34725,set ofM3 bolts and nuts and washers, set of M3 standoffs,glue
 ## Step 1 Heart of the machine
- p
+ ![circuit marble sorting](https://user-images.githubusercontent.com/46948689/52179773-5e626e00-2804-11e9-9194-80871e2ac4ff.jpg)
+
 The colour sensor is connected via 12C and the GND and 5volt VCC connections on the front of the arduino.
 12C is a very serial connection used for communication between the sensor and arduino
 ## Step 2 working principle
+
 The little arduino leonardo has three output connections,D1,D5 and D9.
 D1 is used to activate the kick mechanism servo to send a marble into the sorting lanes.It is also reserts the marble counter.
 D5 is used to set the storage selector servo in the right position, depending on the outcome of the colour sensor and it sets the hand pointer servo to point to the detected marble colour on the front of the machine.
