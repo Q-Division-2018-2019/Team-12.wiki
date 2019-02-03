@@ -30,6 +30,9 @@ The existing solutions for this problem
 1.## Gravity based sorting
 ### Materials required
 plastic cups,craft sticks,paper,tape,glue,,scissors,A few dozen "small"marbles or plastic.A diameter of six millimeters or roughly1/4-inch,works well.
+
+***
+
 ,A few dozen "large" marbles, plastic or wooden beads from a craft store.A diameter of 12 mm or roughly1/2-inch works well.
 It is unlikely that you will build a machine that works perfectly on the first try.In particular, some of the smaller marbles might roll too quickly across the grate while staying on the flat side of an side an craft stick,and never fall through one of the holes,so they wind up in the wrong up.There are multiple ways you could fix this.You can make the grate longer,to increase the odds that the small marbles will fall through a hole.You can tilt the craft sticks or put them on edge so the"flat" sides are not sitting horizontally,so the smaller marbles will always roll down towards the holes.You can put other craft stick pieces perpindcular to the rest of the grate to serve as obstacles,causing the marbles to bounce around as they roll down-again,increasing the odds that the small ones will fall throug the holes.Once youimproveyour grate,you should be able to build a machine that can perfectly sort the large and small marbles.it can also help if you pour the marbles into the machine slowly instead dumping them in all at once.
 
