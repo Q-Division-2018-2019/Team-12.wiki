@@ -101,7 +101,17 @@ rotates again till the skittle drop into the guiderail.
 The material that i used for this project is a 3mm tick fiberboard .I redraw the partson thefiberboard according to the drawings and using a small hand saw cut all the parts to size.
 Once i got all the parts ready, i started assembling them.First assembled the outer parts using a glue gun.
 then using all-purpose glue i glued the two servo motors on their platforms and attached them to the assembly.
-After that again using a glue i attached the guide rail on the bottom
+After that again using a glue i attached the guide rail on the bottom servo motor as well as supports and the platform needed for the top servo motor
+1
+next ,I inserted a switch and a power jack for powering the arduino with a 5V adapter and on the third platform i inserted the color sensor.I connected the components together according to the following circuit schematics:
+1
+### Materials Required:
+1. TCS230 TCS3200 color sensor
+1. Arduino Nano
+1. Breadboard and jump wires
+1. servo motor
+1. switch
+1. power jack
 
 
 
