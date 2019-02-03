@@ -73,3 +73,6 @@ cleaned the welds with angle grinder,and weld all parts together .after tack wel
 # colour sorting
 ### figure diagram:block diagram
 
+
+![2](https://user-images.githubusercontent.com/46928180/52175504-f5123900-27ca-11e9-9a85-5d3b2d00f169.png)
+
