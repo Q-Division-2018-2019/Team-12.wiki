@@ -102,7 +102,8 @@
 * Once i got all the parts ready, i started assembling them.First assembled the outer parts using a glue gun.
 * then using all-purpose glue i glued the two servo motors on their platforms and attached them to the assembly.
 * After that again using a glue i attached the guide rail on the bottom servo motor as well as supports and the platform needed for the top servo motor
-* 1
+![5](https://user-images.githubusercontent.com/46928180/52178950-5f8e9d80-27fa-11e9-9157-94780c5c3506.jpg)
+
 * next ,I inserted a switch and a power jack for powering the arduino with a 5V adapter and on the third platform i inserted the color sensor.I connected the components together according to the following circuit schematics:
 * 1
  ### Materials Required:
