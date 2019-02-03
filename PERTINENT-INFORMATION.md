@@ -44,7 +44,7 @@
 * ### Materials you will need:
 * **The following littlebit components,used for the electronic part of the machine:**
 * 1 usb power,1 dimmer, 3 servo's,2 adhesive shoes,3 servo accesories, 1 split wire,1 synth speaker,2 mounting boards,1remote infrared trigger,1 arduino leonardo, 1mp3 player, 1 number+bit,1 wall wart power adapter,5 bitsnaps,3 wires, MDF wood 6mm,white cardboard 1mm, wooden marbles 25mm, colour sensor adafruit TCS34725,set ofM3 bolts and nuts and washers, set of M3 standoffs,glue
-Step 1 Heart of the machine
+## Step 1 Heart of the machine
  p
 The colour sensor is connected via 12C and the GND and 5volt VCC connections on the front of the arduino.
 12C is a very serial connection used for communication between the sensor and arduino
@@ -55,10 +55,19 @@ D5 is used to set the storage selector servo in the right position, depending on
 D9 is used to show the number of marbles of a certain colour on the number bit, also located on the front.
 D9 is used to show the number of marbles of a certain colour on the number bit, also located on the front
 The littlebits arduino leonardo has three input connections.DO,AO and A1
-In this machine onlyAO is used for the infrared remote detector which activates the final counting after the machine has stopped sorting.Via this connecting the whole machine is also powered with 5volt via USB power supply
+In this machine only AO is used for the infrared remote detector which activates the final counting after the machine has stopped sorting.Via this connecting the whole machine is also powered with 5volt via USB power supply
 ## Step 3 mechanism
-I made a cardboardselector to send the marbles into their storage lanes.Dimensions W*D*H 74*33*20mm
-with a sloped surface inside.The selector is glued on the cirlar servo accessory.I made it as small ascssble,adding too much weight on the servo made it jitter a lot.
+I made a cardboard  selector to send the marbles into their storage lanes.Dimensions W*D*H 74*33*20mm
+with a sloped surface inside.The selector is glued on the circular servo accessory.I made it as small ascssble,adding too much weight on the servo made it jitter a lot.
+Next I made a wooden and cardboard cylindrical device, the mechanism.It is glued to a circular servo accessory.When the servo is turned on, it catches a marble and kicks it into the cardboard selector from step1.
+## step 4 color sensor principle
+I made a wooden ramp with TCS34725 colour sensor inside. The marble, caught inside the mechanism lands on the top of the sensor so it can measure colour. It has a small piece of clear plastic on its surface to avoid blocking the marble on the hole where the sensor is located.
+## step 5 counting 
+Behind a white cardboard background the number+bit and a servo are mounted.The servo is connected to a hand pointer which makes the small moves as the marble selector.This servo is connected to the circuit via a dimmer to adjust the angle of the hand pointer.The counter remembers the amount of marbles per colour is reset to zero when the final counting procedure is activated via the remote control
+p
+### references
+(SDA on the D2 input and SCL on the D3 input).You can check the ada fruit website for mare details on colour sensor
+www.instructables.com
 * # 3.METAL SORTING
 * ### materials required:
 * 2pcs:30*30*1.5mm box section,500mm long.
