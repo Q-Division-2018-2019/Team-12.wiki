@@ -67,7 +67,8 @@ Next I made a wooden and cardboard cylindrical device, the mechanism.It is glued
 I made a wooden ramp with TCS34725 colour sensor inside. The marble, caught inside the mechanism lands on the top of the sensor so it can measure colour. It has a small piece of clear plastic on its surface to avoid blocking the marble on the hole where the sensor is located.
 ## step 5 counting 
 Behind a white cardboard background the number+bit and a servo are mounted.The servo is connected to a hand pointer which makes the small moves as the marble selector.This servo is connected to the circuit via a dimmer to adjust the angle of the hand pointer.The counter remembers the amount of marbles per colour is reset to zero when the final counting procedure is activated via the remote control
-p
+![marble sorting](https://user-images.githubusercontent.com/46948689/52179835-08da9100-2805-11e9-92a4-555d45d6dbe9.jpg)
+
 ### references
 (SDA on the D2 input and SCL on the D3 input).You can check the ada fruit website for mare details on colour sensor
 www.instructables.com
