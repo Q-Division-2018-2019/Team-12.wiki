@@ -3,7 +3,7 @@
 ### Users     : 
 |  Sl.no   |     Questions such as                          |   This Questions helps designer to   |
 |----------|------------------------------------------------|--------------------------------------|
-|1)        |What should be the size of the machine?         |   30*26*35cm                         |
+|1)        |What should be the size of the machine?         |   l*b*h=30cm*26cm*35cm                         |
 |2)        |How many colours should it sort?                |  4 colours                           | 
 |3)        |On what basis should it sort?                   |    colour                            |
 |4)	   |Should it have a battery back up?               |    No                                |
@@ -54,7 +54,8 @@
 4. Compact
 5. Time frame
 
-_**Problem definition version1.1**_    Design a portable colour sorting machine which is affordable, user friendly, compact and speed sorting capacity.
+_**Problem definition version1.1**_   
+     Design a portable colour sorting machine which is affordable, user friendly, compact and speed sorting capacity.
 
 ##  1.2 Identify constraints
 1. Cost of the machine should not exceed Rs.3000.
@@ -63,7 +64,8 @@ _**Problem definition version1.1**_    Design a portable colour sorting machine 
 4. It should sort 10 items per minute.
 5. It should sort 4 colours.
 
-_**Problem definition version1.2**_    Design a portable colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg, Dimensions of the machine should not exceed 30cm*26cm*35cm, which sorts 10 items per minute and 4 colours.
+_**Problem definition version1.2**_   
+     Design a portable colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg, Dimensions of the machine should not exceed 30cm*26cm*35cm, which sorts 10 items per minute and 4 colours.
 
 
 ## 1.3 Establish functions
@@ -73,4 +75,5 @@ _**Problem definition version1.2**_    Design a portable colour sorting machine 
 3. Counting the number of marbles of each colour.
 
 
-_**Problem definition version1.3**_   Design a colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg and Dimensions of the machine should not exceed 30cm*26cm*35cm, which sorts 10 items per minute and 4 colours. Which sorts colour and gives an indication of colour while sorting and count the number of marbles of each colour. 
+_**Problem definition version1.3**_  
+     Design a colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg and Dimensions of the machine should not exceed 30cm*26cm*35cm, which sorts 10 items per minute and 4 colours. Which sorts colour and gives an indication of colour while sorting and count the number of marbles of each colour. 
