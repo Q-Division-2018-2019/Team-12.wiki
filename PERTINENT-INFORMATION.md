@@ -6,9 +6,6 @@ Colour sorters are machines that are used on the production lines in bulk  produ
 
 ### Sources of information:
 
- **https://howtomechatronics.com/projects/arduino-color-sorter-project/**
-
-          This is a project where we can make arduino color sorter project using two servo motors and color sensor which is quite simple but easy to build .We should first make 3D model and design of colour sorter,even we got to know about the design ideas and also how to write a program.Here we got to clear idea about components and their working principle and design model.
 
 **https://www.instructables.com/id/Magical-Marble-Sorting-Machine/**
  
@@ -22,6 +19,14 @@ From this reference we got to know about another design model which used conveye
 
 **https://www.youtube.com/watch?v=4DbrWAGDADs**
 
-Here we got more information about usage of servo motors and  a  basic idea about sorting machine 
+Here we got more information about usage of servo motors and  a  basic idea about sorting machine and detailed explanation about the project.
+
+
+**https://howtomechatronics.com/projects/arduino-color-sorter-project/**
+
+          This is a project where we can make arduino color sorter project using two servo motors and color sensor which is quite simple but easy to build .We should first make 3D model and design of colour sorter,even we got to know about the design ideas and also how to write a program.Here we got to clear idea about components and their working principle and design model.
+
+
+
 
 
