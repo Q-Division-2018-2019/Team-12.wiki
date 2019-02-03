@@ -13,7 +13,7 @@
 |8)	   |Should the equipment require full time operator?|  No                                  |
 |9)	   |Should it be portable?                          |           Yes                        |
 |10)       |How should it look?                             |        Good                          | 
-|11)       |What should be the cost of the machine?         |           Rs 3000                    |
+|11)       |What should be the cost of the machine?         |         upto  Rs 3000                    |
 |12)       |What should be the sorting speed?               |  10 marbles per minute               | 
 |13)       |What age group should use the machine?          |        above 10 years                | 
 |14)       |Should it count the number of each colour?      |             Yes                      |
