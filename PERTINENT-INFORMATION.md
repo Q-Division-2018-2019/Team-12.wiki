@@ -105,7 +105,9 @@
 ![5](https://user-images.githubusercontent.com/46928180/52178950-5f8e9d80-27fa-11e9-9157-94780c5c3506.jpg)
 
 * next ,I inserted a switch and a power jack for powering the arduino with a 5V adapter and on the third platform i inserted the color sensor.I connected the components together according to the following circuit schematics:
-* 1
+
+![6](https://user-images.githubusercontent.com/46928180/52178985-d1ff7d80-27fa-11e9-8953-c12f45c4ddb2.png)
+
  ### Materials Required:
  1. TCS230 TCS3200 color sensor
  1. Arduino Nano
