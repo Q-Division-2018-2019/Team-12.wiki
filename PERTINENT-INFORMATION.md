@@ -78,5 +78,10 @@ cleaned the welds with angle grinder,and weld all parts together .after tack wel
 Prototype Design parameters the proposed system is designed for automic sorting of red or green or black coloured products.
 the prototype consists of two DC motors ,two conveyor belt,a PIC anda color sensing circuit using TCS230.DCmotors are used to control the conveyor belts. after integeration the programmed PIC and the TCS30 circuittry with structure of the model,we measure the  frequency of signals corresponding to each color by observing them on CRO.based on 34 international journal of research and innovation in science and technology volume 2:issue:2015 this study the timer delay value is adjusted by re-programming the PIC.The time required for the product to reach the container in separator placed on the second conveyor belt is also considered .L293D Hybrid IC is used to drive both in clockwise and anti clockwise direction,which provides the to and fro movement of the container of dimensions 9*30*7cm.Separator were used to create compartments of equal sizes meant for collecting objects of same colour .The end section of the DC motor(12V,30rpm),which is used to control the movement of second conveyor belt in order to position the separator according to the sensor output.The whole framework,excluding theDC power supply,weighed 1.5kg approximately and was27cm tall,35cm wide and 77cm long.
 ![3](https://user-images.githubusercontent.com/46928180/52175848-175a8580-27d0-11e9-8c93-615a896e691e.png)
+# Arduino color sorter project
+### Design
+
+***
 
 
+All we need for this arduino project is one color sensor (TCS3200) and two hobbyist servo motors ,which makes this project quite simple but yet very fun to build it .in the first place ,using the solidworks 3D modeling software I made the design of the color sorter and here's its working principle:
