@@ -70,8 +70,8 @@ Behind a white cardboard background the number+bit and a servo are mounted.The s
 ![marble sorting](https://user-images.githubusercontent.com/46948689/52179835-08da9100-2805-11e9-92a4-555d45d6dbe9.jpg)
 
 ### references
-(SDA on the D2 input and SCL on the D3 input).You can check the ada fruit website for mare details on colour sensor
-www.instructables.com
+-(SDA on the D2 input and SCL on the D3 input).You can check the ada fruit website for mare details on colour sensor.
+-www.instructables.com
 * # 3.METAL SORTING
 * ### materials required:
 * 2pcs:30*30*1.5mm box section,500mm long.
