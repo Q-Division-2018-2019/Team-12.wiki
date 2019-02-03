@@ -27,7 +27,7 @@ Here we got more information about usage of servo motors and  a  basic idea abou
           This is a project where we can make arduino color sorter project using two servo motors and color sensor which is quite simple but easy to build .We should first make 3D model and design of colour sorter,even we got to know about the design ideas and also how to write a program.Here we got to clear idea about components and their working principle and design model.
 ## EXISTING SOLUTION
 The existing solutions for this problem
-1.## Gravity based sorting
+#  1. Gravity based sorting
 ### Materials required
 plastic cups,craft sticks,paper,tape,glue,,scissors,A few dozen "small"marbles or plastic.A diameter of six millimeters or roughly1/4-inch,works well.
 
@@ -44,7 +44,7 @@ It is unlikely that you will build a machine that works perfectly on the first t
 ### Materials you will need:
 **The following littlebit components,used for the electronic part of the machine:**
 1 usb power,1 dimmer, 3 servo's,2 adhesive shoes,3 servo accesories, 1 split wire,1 synth speaker,2 mounting boards,1remote infrared trigger,1 arduino leonardo, 1mp3 player, 1 number+bit,
-# METAL SORTING
+# 3.METAL SORTING
 ### materials required:
 2pcs:30*30*1.5mm box section,500mm long.
 1pcs:30*30*1.5mm box section,470mm long.
@@ -70,7 +70,7 @@ cleaned the welds with angle grinder,and weld all parts together .after tack wel
 
 
 ***
-# colour sorting
+# 4.colour sorting
 ### figure diagram:block diagram
 
 
@@ -78,7 +78,7 @@ cleaned the welds with angle grinder,and weld all parts together .after tack wel
 Prototype Design parameters the proposed system is designed for automic sorting of red or green or black coloured products.
 the prototype consists of two DC motors ,two conveyor belt,a PIC anda color sensing circuit using TCS230.DCmotors are used to control the conveyor belts. after integeration the programmed PIC and the TCS30 circuittry with structure of the model,we measure the  frequency of signals corresponding to each color by observing them on CRO.based on 34 international journal of research and innovation in science and technology volume 2:issue:2015 this study the timer delay value is adjusted by re-programming the PIC.The time required for the product to reach the container in separator placed on the second conveyor belt is also considered .L293D Hybrid IC is used to drive both in clockwise and anti clockwise direction,which provides the to and fro movement of the container of dimensions 9*30*7cm.Separator were used to create compartments of equal sizes meant for collecting objects of same colour .The end section of the DC motor(12V,30rpm),which is used to control the movement of second conveyor belt in order to position the separator according to the sensor output.The whole framework,excluding theDC power supply,weighed 1.5kg approximately and was27cm tall,35cm wide and 77cm long.
 ![3](https://user-images.githubusercontent.com/46928180/52175848-175a8580-27d0-11e9-8c93-615a896e691e.png)
-# Arduino color sorter project
+# 5.Arduino color sorter project
 ### Design
 
 ***
@@ -90,9 +90,22 @@ All we need for this arduino project is one color sensor (TCS3200) and two hobby
 
 ![4](https://user-images.githubusercontent.com/46928180/52175914-3574b580-27d1-11e9-8f8e-a6e939bda7d1.jpg)
 
+-intially ,the colored skittles which are held in the charger drop into the platform attached on the top servo motor.
+-Then the servo motor rotates and brings the skittle to color sensor which detect its color.
+-after that the bottom servo motor rotates to the particular positionand then the top servo motor
+rotates again till the skittle drop into the guiderail.
+
+***
+
+## Building the Arduino color sorter 
+The material that i used for this project is a 3mm tick fiberboard .I redraw the partson thefiberboard according to the drawings and using a small hand saw cut all the parts to size.
+Once i got all the parts ready, i started assembling them.First assembled the outer parts using a glue gun.
+then using all-purpose glue i glued the two servo motors on their platforms and attached them to the assembly.
+After that again using a glue i attached the guide rail on the bottom
 
 
-|
+
+
 
 |   Sl.no   |    Parts Used      |     Mechanism    |   links   |
 |-----------|--------------------|------------------|-----------|
