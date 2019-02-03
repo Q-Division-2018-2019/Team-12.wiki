@@ -66,7 +66,3 @@ then i weld parts together .used 2mm rod and 70A current(can't say is scale in m
 cleaned the welds with angle grinder,and weld all parts together .after tack welds,make sure that everything is nice,then weld structure together.
 
 
-
-
-
-
