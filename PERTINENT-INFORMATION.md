@@ -50,6 +50,7 @@
 The colour sensor is connected via 12C and the GND and 5volt VCC connections on the front of the arduino.
 12C is a very serial connection used for communication between the sensor and arduino
 ## Step 2 working principle
+![circuit marble sorting2](https://user-images.githubusercontent.com/46948689/52179810-c5802280-2804-11e9-9801-05cc8279d02d.jpg)
 
 The little arduino leonardo has three output connections,D1,D5 and D9.
 D1 is used to activate the kick mechanism servo to send a marble into the sorting lanes.It is also reserts the marble counter.
