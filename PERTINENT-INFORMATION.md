@@ -49,6 +49,17 @@ It is unlikely that you will build a machine that works perfectly on the first t
 2pcs:30*30*1.5mm box section,500mm long.
 1pcs:30*30*1.5mm box section,470mm long.
 ### Framing:
+5pcs:20*20*3mm L-profile(angle iron)470mm long.
+2pcs:30*20*3mm L-profile 720mm long.both ends are cut to 22.5 degree angle,both to same direction.(longer side is angled)
+2pcs:30*20*3mm L-profile 390mm long.lower end 66 degree,upper 56.angles cut to opposite directions.
+4 pcs steel sheets.465mm wide,212mm long ,i used 1,5 and 2mm sheets.(surplus)
+(bends 10mm lid,110mm vertical side,90(+2mm working allowance to vertical side)mm horizontal see the pictures)
+
+framing is made from 20*20*3mm and 30*20*3mm angle iron.
+20*20*3mm parts are cut to length 470mm.same as the inner of the feets/stand.
+20*20*3mm parts are cut to length 720mm,both ends are cut to 22.5 degree angle.(angles in same direction,wider side is angled.)
+470mm long angle irons are tack weld between 720mm pieces with 100 mm interval.remeber to place 720mm long pieces mirrored,wider side in from both.
+first
 
 
 
