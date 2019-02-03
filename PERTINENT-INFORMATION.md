@@ -48,7 +48,17 @@ Step 1 Heart of the machine
  p
 The colour sensor is connected via 12C and the GND and 5volt VCC connections on the front of the arduino.
 12C is a very serial connection used for communication between the sensor and arduino
-## Step 2
+## Step 2 working principle
+The little arduino leonardo has three output connections,D1,D5 and D9.
+D1 is used to activate the kick mechanism servo to send a marble into the sorting lanes.It is also reserts the marble counter.
+D5 is used to set the storage selector servo in the right position, depending on the outcome of the colour sensor and it sets the hand pointer servo to point to the detected marble colour on the front of the machine.
+D9 is used to show the number of marbles of a certain colour on the number bit, also located on the front.
+D9 is used to show the number of marbles of a certain colour on the number bit, also located on the front
+The littlebits arduino leonardo has three input connections.DO,AO and A1
+In this machine onlyAO is used for the infrared remote detector which activates the final counting after the machine has stopped sorting.Via this connecting the whole machine is also powered with 5volt via USB power supply
+## Step 3 mechanism
+I made a cardboardselector to send the marbles into their storage lanes.Dimensions W*D*H 74*33*20mm
+with a sloped surface inside.The selector is glued on the cirlar servo accessory.I made it as small ascssble,adding too much weight on the servo made it jitter a lot.
 * # 3.METAL SORTING
 * ### materials required:
 * 2pcs:30*30*1.5mm box section,500mm long.
