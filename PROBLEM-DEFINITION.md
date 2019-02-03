@@ -18,3 +18,25 @@
 |13)       |What age group should use the machine?          |                                      | 
 |14)       |Should it count the number of each colour?      |                                      |
 
+### Obtain the information through basic survey and customer interaction and arrive at requirements
+|sl.no|   Observation and from Lit. Survey	            |                      Requirements    |
+|-----|-----------------------------------------------------|--------------------------------------|
+|1)   |	Based on the cost of the competating sorting machine in the market.|It should cost up to Rs.3000.|
+|2)   | Based on the weight of the other machines, the weight that can be easily carried.|The machine should lie within 3kg to 5kg.|
+|3)   | Based on the sorting machine in the market size should be compactible.|	Length*Breadth*Height should be in the order of 30cm*26cm*35cm.|
+|4)   |	Looking at the other competating sorting products, sorting time should be less.| It should sort 8 items per minute.|
+|5)   |	By comparing with other products of sorting in market, will provide good features.|	It should give indication for the colour.| 
+
+
+
+
+## 1.1 Identify client’s objectives
+### Step 1: Prepare a list of design objectives
+|Sl. No| 	Objectives         |
+|------|------------------------------|
+|1)    | Portable (easy to carry)     |
+|2)    | It Should be affordable (less initial cost, low maintenance)|  
+|3)    | It should  be compact        | 
+|4)    | Time frame (speed sorting )  |
+|5)    | User Friendly ( Easy to use )|
+
