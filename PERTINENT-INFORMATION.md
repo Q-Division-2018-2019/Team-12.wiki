@@ -98,8 +98,9 @@ All we need for this arduino project is one color sensor (TCS3200) and two hobby
 |-----------|--------------------|------------------|-----------|
 |   1.      | Arduino(electronic)|The arduino board is a microcontroller Wi-Fi-Adapter:Wi-Fi is a high-speed internet connection and network connection without use of any cables of wires|https://www.instructables.com/|
 |   2.      |Colour sensor(Electronic)|It works by shining a white light at an object and then recording the reflected colour|https://www.instructables.com/|
-|   3.      |Servo motor|(mechanical and electronic)|It is a motor that helps in rotating gear|https://www.pololu.com/|
-|   4.      |
+|   3.      |Servo motor(mechanical and electronic)|It is a motor that helps in rotating gear|https://www.pololu.com/|
+|   4.      |Stepper motor(electromechanical|It converts electrical power into mechanical power|https://www.elprocus.com/|
+|    5.     | Cables(mechanical)|These are connected with servo motors with computers|https://www.sabcable.com/|
                                        
 
 
