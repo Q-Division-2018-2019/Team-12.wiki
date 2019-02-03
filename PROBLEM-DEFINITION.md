@@ -3,20 +3,20 @@
 ### Users     : 
 |  Sl.no   |     Questions such as                          |   This Questions helps designer to   |
 |----------|------------------------------------------------|--------------------------------------|
-|1)        |What should be the size of the machine?         |                                      |
-|2)        |How many colours should it sort?                |                                      | 
-|3)        |On what basis should it sort?                   |                                      |
-|4)	   |Should it have a battery back up?               |                                      |
-|5)        |What should be the weight of the machine?       |                                      |
-|6)	   |What sorting is expected from the machine?      |                                      | 
-|7)	   |What other features are expected?               |                                      |
-|8)	   |Should the equipment require full time operator?|                                      |
-|9)	   |Should it be portable?                          |                                      |
-|10)       |How should it look?                             |                                      | 
-|11)       |What should be the cost of the machine?         |                                      |
-|12)       |What should be the sorting speed?               |                                      | 
-|13)       |What age group should use the machine?          |                                      | 
-|14)       |Should it count the number of each colour?      |                                      |
+|1)        |What should be the size of the machine?         |   30*26*35cm                         |
+|2)        |How many colours should it sort?                |  4 colours                           | 
+|3)        |On what basis should it sort?                   |    colour                            |
+|4)	   |Should it have a battery back up?               |    No                                |
+|5)        |What should be the weight of the machine?       |   3kg to 5kg                         |
+|6)	   |What sorting is expected from the machine?      |     Marbles                          | 
+|7)	   |What other features are expected?               |   Counting and indication of colour  |
+|8)	   |Should the equipment require full time operator?|  No                                  |
+|9)	   |Should it be portable?                          |           Yes                        |
+|10)       |How should it look?                             |        Good                          | 
+|11)       |What should be the cost of the machine?         |           Rs 3000                    |
+|12)       |What should be the sorting speed?               |  10 marbles per minute               | 
+|13)       |What age group should use the machine?          |        above 10 years                | 
+|14)       |Should it count the number of each colour?      |             Yes                      |
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl.no|   Observation and from Lit. Survey	            |                      Requirements    |
