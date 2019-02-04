@@ -34,7 +34,7 @@
 |Sl. No| 	Objectives         |
 |------|------------------------------|
 |1)    | Portable (easy to carry)     |
-|2)    | It Should Automatic (no need of full  time operator)|  
+|2)    | It Should be Automatic (no need of full  time operator)|  
 |3)    | It should  be compact        | 
 |4)    | sorting                      |
 |5)    | User Friendly ( Easy to use )|
