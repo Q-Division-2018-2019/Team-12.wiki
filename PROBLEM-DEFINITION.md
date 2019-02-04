@@ -18,6 +18,7 @@
 |13)       |What age group should use the machine?          |        above 10 years             (c)   | 
 |14)       |Should it indicate the colour?                  |    Yes                            (f)   |
 |15)       |Where Should the Machine store the sorted marbles| in the lanes                     (f)   |
+|16)       |Should it give an indication on completion of sorting | Yes                         (f)   |
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl.no|   Observation and from Lit. Survey	            |                      Requirements    |
@@ -71,11 +72,13 @@ _**Problem definition version1.2**_
 
 ## 1.3 Establish functions
 
-1. Colour sorting.
-2. Colour indication.
-3. Counting the number of marbles of each colour.
-4. Store the sorted marble in lanes.
+
+1. Colour indication.
+2. Counting the number of marbles of each colour.
+3. Store the sorted marble in lanes.
+4. An indication on completion.
+5. Colour Sorting.
 
 
 _**Problem definition version1.3**_  
-     Design a colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg and Dimensions of the machine should not exceed 30cmx26cmx35cm, which sorts 8 items per minute and 4 colours. Which sorts colour and gives an indication of colour while sorting , count the number of marbles of each colour and store the sorted marbles in the lanes. 
+     Design a colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg and Dimensions of the machine should not exceed 30cmx26cmx35cm, which sorts 8 items per minute and 4 colours. Which sorts colour and gives an indication of colour while sorting , count the number of marbles of each colour, store the sorted marbles in the lanes and give an indication on completion.  
