@@ -25,7 +25,7 @@
 |1)   |	Based on the cost of the competating sorting machine in the market.|It should cost up to Rs.3000.|
 |2)   | Based on the weight of the other machines, the weight that can be easily carried.|The machine should lie within 3kg to 5kg.|
 |3)   | Based on the sorting machine in the market size should be compactible.|	Length*Breadth*Height should be in the order of 30cm*26cm*35cm.|
-|4)   |	Looking at the other competating sorting products, sorting time should be less.| It should sort 8 items per minute.|
+|4)   |	Looking at the other competating sorting products, sorting time should be less.| It should sort 8 marbles per minute.|
 |5)   |	By comparing with other products of sorting in market, will provide good features.|	It should give indication for the colour.| 
 
 
