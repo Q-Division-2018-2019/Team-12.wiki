@@ -18,6 +18,8 @@
 |13)       |Should it indicate the colour?                  |    Yes                            (f)   |
 |14)       |Where Should the Machine store the sorted marbles| in the lanes                     (f)   |
 |15)       |Should it give an indication on completion of sorting | Yes                         (f)   |
+|16)      |What is the size of the marbles you want to sort? |    radius of 1cm to 2cm          (c)   |
+|17)      |How many marbles should it store?   | 10 Marbles (c)                            |
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl.no|   Observation and from Lit. Survey	            |                      Requirements    |
@@ -57,7 +59,7 @@
 
 
 _**Problem definition version1.1**_   
-     Design a portable colour sorting machine which is Automatic, user friendly, compact and speed sorting capacity.
+     Design a portable marble sorting machine based on which is Automatic, user friendly, compact and speed sorting capacity.
 
 ##  1.2 Identify constraints
 1. Cost of the machine should not exceed Rs.3000.
@@ -65,9 +67,11 @@ _**Problem definition version1.1**_
 3. Dimensions of the machine should not exceed 30cmx26cmx35cm.
 4. It should sort 8 items per minute.
 5. It should sort 4 colours.
+6. It should store 10 marbles.
+7. Radius of the marbles should be in the range 1cm to 2cm.
 
 _**Problem definition version1.2**_   
-     Design a portable colour sorting machine which is Automatic, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg, Dimensions of the machine should not exceed 30cmx26cmx35cm, which sorts 8 items per minute and 4 colours.
+     Design a portable marble sorting machine based on colour which is Automatic, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg, Dimensions of the machine should not exceed 30cmx26cmx35cm, which sorts 8 items per minute, 4 colours, Stores 10 marbles and radius of 1cm to 2cm.
 
 
 ## 1.3 Establish functions
@@ -81,4 +85,5 @@ _**Problem definition version1.2**_
 
 
 _**Problem definition version1.3**_  
-     Design a colour sorting machine which is Automatic, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg and Dimensions of the machine should not exceed 30cmx26cmx35cm, which sorts 8 items per minute and 4 colours. Which sorts colour and gives an indication of colour while sorting , count the number of marbles of each colour, store the sorted marbles in the lanes and give an indication on completion.  
+     Design a portable marble sorting machine  based on colour which is Automatic, user friendly and compact . Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg and Dimensions of the machine should not exceed 30cmx26cmx35cm, which sorts 8 items per minute, sorts 4 colours, Stores 10 marbles and radius of 1cm to 2cm.
+. Which gives an indication of colour while sorting , count the number of marbles of each colour, store the sorted marbles in the lanes and give an indication on completion.  
