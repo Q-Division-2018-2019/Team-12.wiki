@@ -16,8 +16,7 @@
 |11)       |What should be the cost of the machine?         |         upto  Rs 3000             (c)      |
 |12)       |What should be the sorting speed?               | up to 8 marbles per minute            (c)   | 
 |13)       |What age group should use the machine?          |        above 10 years             (c)   | 
-|14)       |Should it count the number of each colour?      |             Yes                   (f)   |
-|15)       |Should it indicate the colour?                  |    Yes                            (f)   |
+|14)       |Should it indicate the colour?                  |    Yes                            (f)   |
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl.no|   Observation and from Lit. Survey	            |                      Requirements    |
