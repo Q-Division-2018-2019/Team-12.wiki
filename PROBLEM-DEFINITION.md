@@ -1,6 +1,6 @@
 ###  Designers : Sumer Singh, Praveen Kotikani, Vinayak Hatti, Vishesh Bhavikatti
-### Clients   : Mr. Vinay Taligeri
-### Users     : 
+### Clients   : Mr. Vinay Talageri
+### Users     : Industries
 |  Sl.no   |     Questions such as                          |   This Questions helps designer to   |
 |----------|------------------------------------------------|--------------------------------------|
 |1)        |What should be the size of the machine?         |   lxbxh=30cmx26cmx35cm           (c)    |
@@ -62,11 +62,11 @@ _**Problem definition version1.1**_
 1. Cost of the machine should not exceed Rs.3000.
 2. Machine should not exceed 5kg.
 3. Dimensions of the machine should not exceed 30cmx26cmx35cm.
-4. It should sort 10 items per minute.
+4. It should sort 8 items per minute.
 5. It should sort 4 colours.
 
 _**Problem definition version1.2**_   
-     Design a portable colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg, Dimensions of the machine should not exceed 30cmx26cmx35cm, which sorts 10 items per minute and 4 colours.
+     Design a portable colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg, Dimensions of the machine should not exceed 30cmx26cmx35cm, which sorts 8 items per minute and 4 colours.
 
 
 ## 1.3 Establish functions
@@ -77,4 +77,4 @@ _**Problem definition version1.2**_
 
 
 _**Problem definition version1.3**_  
-     Design a colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg and Dimensions of the machine should not exceed 30cmx26cmx35cm, which sorts 10 items per minute and 4 colours. Which sorts colour and gives an indication of colour while sorting and count the number of marbles of each colour. 
+     Design a colour sorting machine which is affordable, user friendly, compact and speed sorting capacity. Cost of the machine should not exceed Rs.3000, Machine should not exceed 5kg and Dimensions of the machine should not exceed 30cmx26cmx35cm, which sorts 8 items per minute and 4 colours. Which sorts colour and gives an indication of colour while sorting and count the number of marbles of each colour. 
