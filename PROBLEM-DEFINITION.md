@@ -20,7 +20,7 @@
 |15)       |Should it give an indication on completion of sorting | Yes                         (f)   |
 |16)      |What is the size of the marbles you want to sort? |    radius of 1cm to 2cm          (c)   |
 |17)      |How many marbles should it store?   | 10 Marbles (c)                            |
-|18)      |How many marbles should the lane store| 10 marbles (c) |
+|18)      |How many marbles should the lane store| 10 Marbles (c) |
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl.no|   Observation and from Lit. Survey	            |                      Requirements    |
