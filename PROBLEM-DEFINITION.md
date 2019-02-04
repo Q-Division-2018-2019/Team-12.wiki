@@ -61,7 +61,7 @@ _**Problem definition version1.1**_
 ##  1.2 Identify constraints
 1. Cost of the machine should not exceed Rs.3000.
 2. Machine should not exceed 5kg.
-3. Dimensions of the machine should not exceed 30cm*26cm*35cm.
+3. Dimensions of the machine should not exceed 30cmx26cmx35cm.
 4. It should sort 10 items per minute.
 5. It should sort 4 colours.
 
