@@ -3,10 +3,10 @@
 ### Users     : 
 |  Sl.no   |     Questions such as                          |   This Questions helps designer to   |
 |----------|------------------------------------------------|--------------------------------------|
-|1)        |What should be the size of the machine?         |   l*b*h=30cm*26cm*35cm           (c)    |
+|1)        |What should be the size of the machine?         |   lxbxh=30cmx26cmx35cm           (c)    |
 |2)        |How many colours should it sort?                |  4 colours                       (c)    | 
 |3)        |On what basis should it sort?                   |    colour                        (o)    |
-|4)	   |Should it have a battery back up?               |    No                            ( )    |
+|4)	   |Should it have a battery back up?               |    No                            (o)    |
 |5)        |What should be the weight of the machine?       |   3kg to 5kg                     (c)    |
 |6)	   |What sorting is expected from the machine?      |     Marbles                      (o)    | 
 |7)	   |What other features are expected?               |   Counting                        (f)  |
@@ -14,7 +14,7 @@
 |9)	   |Should it be portable?                          |           Yes                     (o)   |
 |10)       |How should it look?                             |        Good                       (o)   | 
 |11)       |What should be the cost of the machine?         |         upto  Rs 3000             (c)      |
-|12)       |What should be the sorting speed?               |  10 marbles per minute            (c)   | 
+|12)       |What should be the sorting speed?               | up to 8 marbles per minute            (c)   | 
 |13)       |What age group should use the machine?          |        above 10 years             (c)   | 
 |14)       |Should it count the number of each colour?      |             Yes                   (f)   |
 |15)       |Should it indicate the colour?                  |    Yes                            (f)   |
