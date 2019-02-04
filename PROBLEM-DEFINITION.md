@@ -1,7 +1,7 @@
 ###  Designers : Sumer Singh, Praveen Kotikani, Vinayak Hatti, Vishesh Bhavikatti
 ### Clients   : Mr. Vinay Talageri
 ### Users     : Industries
-|  Sl.no   |     Questions such as                          |   This Questions helps designer to   |
+|  Sl.no   |     Questions such as                          |   This Answers helps designer        |
 |----------|------------------------------------------------|--------------------------------------|
 |1)        |What should be the size of the machine?         |   lxbxh=30cmx26cmx35cm           (c)    |
 |2)        |How many colours should it sort?                |  4 colours                       (c)    | 
