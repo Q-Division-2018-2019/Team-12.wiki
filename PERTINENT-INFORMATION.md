@@ -1,3 +1,4 @@
+# Sorting Robot
 * #   INTRODUCTION
 * Now a days automation is playing major role in many fields and disciplines .Robot is a machine that can perform some operation by taking an instructions in the form of program or some other signals.These robots are basically machines which can perform highly repetitive tasks better than humans.These robots are very much useful in every much useful in every fields.Automating many of the tasks in the industries may help to improve the efficiency of manufacturing system.
 
