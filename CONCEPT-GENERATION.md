@@ -25,7 +25,7 @@ Design a portable marble sorting machine based on colour which is Automatic, use
 |3. | Indication on completion.|
 |4. |Stores the marble.|
 
-![pic 2](https://user-images.githubusercontent.com/46882663/52529730-2b950a00-2d1d-11e9-83b2-d5fbe1d3577b.png)
+![pic 4](https://user-images.githubusercontent.com/46882663/52531016-cb11c700-2d34-11e9-96c5-ad4175a7d5ee.png)
 
 
 
