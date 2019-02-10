@@ -31,6 +31,21 @@ Design a portable marble sorting machine based on colour which is Automatic, use
 
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
 
+![pic 3](https://user-images.githubusercontent.com/46882663/52529749-97777280-2d1d-11e9-943b-a0f70aaeaedf.png)
+
+
+
+### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions. (You are allowed to use internet to explore means)
+|Sl .no| Function|	Mean1|	Mean2|	Mean3|	Mean4|
+|------|---------|-----------|-------|-------|-------|
+|1.| Colour indication|	LED | 	Display|	Voice|	Receipt|
+|2. |Counting|	Display|	Voice|	Receipt|	Rotating hand|
+|3.|Store  marble|	lanes|	cups|	boxes|	pipes|
+|4.|Indication on completion|	Beep|	LED|	Display|	Voice|
+|5.|  Sorting|	Robotic arm|	Pipe|	Card board|	Seperator|
+|6.| Detection of marbles left	|Sensor	|Moving card board |		|                   |
+
+### Draw Concept 1
 
 
 
@@ -46,23 +61,7 @@ Design a portable marble sorting machine based on colour which is Automatic, use
 
 
 
-
-
-
-
-
-
-
-Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions. (You are allowed to use internet to explore means)
-Function	Mean1	Mean2	Mean3	Mean4
-1. Colour indication	LED 	Display	Voice	Receipt
-2.Counting	Display	Voice	Receipt	Rotating hand
-3.Store  marble	lanes	cups	boxes	pipes
-4.Indication on completion	Beep	LED	Display	Voice
-5.  Sorting	Robotic arm	Pipe	Card board	Seperator
-6. Detection of marbles left	Sensor	Moving card board		
-
-Draw Concept 1
+### Draw concept 2
 
 
 
@@ -72,23 +71,7 @@ Draw Concept 1
 
 
 
-
-
-
-
-
-
-Draw concept 2
-
-
-
-
-
-
-
-
-
-Draw concept 3
+### Draw concept 3
 
 
 
@@ -104,4 +87,4 @@ Draw concept 3
 
 
 
-Draw concept 4
+### Draw concept 4
