@@ -1,0 +1,121 @@
+### Task 2.1:  Formulate the problem definition by listing objectives, constraints and functions.
+
+Problem definition:
+Design a portable marble sorting machine based on colour which is Automatic, user friendly and compact . Cost of the machine should not exceed Rs.3000, Weight should not exceed 5kg , which sorts 8 items per minute, sorts 4 colours, Stores 10 marbles, radius of 1cm to 2cm and lane should store 10 marbles. Which gives an indication of colour while sorting , count the number of marbles of each colour, store the sorted marbles in the lanes and give an indication on completion.
+
+
+
+
+### Task 2.2: List the inputs, outputs of the system and represent black box model 
+|SL.NO| Inputs |	Outputs|
+|-----|--------|---------------|
+|1.   | Ac power supply	|1. Sorts the Marble based on colour.|
+|2.   | Coloured Marbles|	2. Indication of colour .|
+|     |                |3. Count the number of  each marbles .|
+|     |                |	4. Indication on completion .|
+
+
+Task 2.3: List the functions of the system shown in the video.
+1.  Indication of colour.
+2. Count the number of each marbles.
+3.  Indication on completion .
+4. Stores the marble.
+
+Draw the functional tree
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+
+
+
+2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions. (You are allowed to use internet to explore means)
+Function	Mean1	Mean2	Mean3	Mean4
+1. Colour indication	LED 	Display	Voice	Receipt
+2.Counting	Display	Voice	Receipt	Rotating hand
+3.Store  marble	lanes	cups	boxes	pipes
+4.Indication on completion	Beep	LED	Display	Voice
+5.  Sorting	Robotic arm	Pipe	Card board	Seperator
+6. Detection of marbles left	Sensor	Moving card board		
+
+Draw Concept 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Draw concept 2
+
+
+
+
+
+
+
+
+
+Draw concept 3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Draw concept 4
