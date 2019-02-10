@@ -14,12 +14,16 @@ Design a portable marble sorting machine based on colour which is Automatic, use
 |     |                |3. Count the number of  each marbles .|
 |     |                |	4. Indication on completion .|
 
+![pic 1](https://user-images.githubusercontent.com/46882663/52529692-9eea4c00-2d1c-11e9-90cc-689a8fd25b57.png)
 
-Task 2.3: List the functions of the system shown in the video.
-1.  Indication of colour.
-2. Count the number of each marbles.
-3.  Indication on completion .
-4. Stores the marble.
+
+### Task 2.3: List the functions of the system .
+|Sl.no| Function |
+|-----|----------|
+|1. | Indication of colour.|
+|2. |Count the number of each marbles.|
+|3. | Indication on completion.|
+|4. |Stores the marble.|
 
 Draw the functional tree
 
