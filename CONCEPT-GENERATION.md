@@ -27,6 +27,8 @@ Design a portable marble sorting machine based on colour which is Automatic, use
 
 
 
+![pic 6](https://user-images.githubusercontent.com/46882663/52636566-f8a46f00-2ef2-11e9-8929-58fe48c265b4.png)
+
 
 
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
