@@ -42,8 +42,8 @@ Design a portable marble sorting machine based on colour which is Automatic, use
 |2. |Counting|	Display|	Voice|	Receipt|	Rotating hand|
 |3.|Store  marble|	lanes|	cups|	boxes|	pipes|
 |4.|Indication on completion|	Beep|	LED|	Display|	Voice|
-|5.|  Sorting|	Robotic arm|	Pipe|	Card board|	Seperator|
-|6.| Detection of marbles left	|Sensor	|Moving card board |		|                   |
+|5.|  Sorting|	Robotic arm|	Pipe|	slider|	Seperator|
+|6.| Detection of marbles left	| I R Sensor	|Moving card board |	ultra sonic sensor	|     Touch sensor              |
 
 ### Draw Concept 1
 
