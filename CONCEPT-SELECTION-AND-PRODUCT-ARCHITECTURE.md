@@ -92,7 +92,20 @@ Functions and subfunctions
 |||count the number of marbles  of each colour.|
 |||store the data.|
 |||display.|
-|3.|	Store the sorted marble in lanes.|
+|3.|	Store the sorted marble in lanes.|guides the marbles to the respective lanes|
+|||store.|
+|4.|	An indication on completion|sense the remaining marbles.|
+|||beep sound.|
+|5.|	Colour Sorting|sense the colour.|
+|||sort accordingly.|
+
+** Subsystems names**
+
+1. Storage(before sorting)
+1. Colour detection unit
+1. Marbles are stored in respective lanes
+1. Beep
+
 
 
 
