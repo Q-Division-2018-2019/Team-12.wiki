@@ -74,7 +74,11 @@
 According to the PUGH chart, design 1 scores the highest and is the best among the 4 designs .So design 1 is selected
 
 
+![whatsapp image 2019-02-12 at 8 38 14 pm](https://user-images.githubusercontent.com/46928180/52652189-a6277a80-2f13-11e9-8169-e8ea13c4ec0e.jpeg)
 
+
+Functional tree
+ 
 
 
 
