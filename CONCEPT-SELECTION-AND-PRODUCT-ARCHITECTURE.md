@@ -79,6 +79,20 @@ According to the PUGH chart, design 1 scores the highest and is the best among t
 
 Functional tree
  
+![pic 6](https://user-images.githubusercontent.com/46882663/52636566-f8a46f00-2ef2-11e9-8929-58fe48c265b4.png)
+
+
+Functions and subfunctions
+
+|Sr.no| Function|Sub functions|
+|-----|---------|-------------|
+|1.   |Colour indication|Detect the colour.|
+|     |                 |       glow the LED.|
+|2.|Counting the number of marbles of each colour|detect the colour
+|||count the number of marbles  of each colour.|
+|||store the data.|
+|||display.|
+|3.|	Store the sorted marble in lanes.|
 
 
 
