@@ -93,7 +93,7 @@ Functions and subfunctions
 |||store the data.|
 |||display.|
 |3.|	Store the sorted marble in lanes.|guides the marbles to the respective lanes|
-|||store.|
+|||store.|### 
 |4.|	An indication on completion|sense the remaining marbles.|
 |||beep sound.|
 |5.|	Colour Sorting|sense the colour.|
@@ -105,6 +105,18 @@ Functions and subfunctions
 1. Colour detection unit
 1. Marbles are stored in respective lanes
 1. Beep
+
+  
+|        |Colour detection unit| Marbles are stored in respective lanes|	Beep|
+|------- |---------------------|---------------------------------------|-----|
+|Energy Interaction|	            0	|        0	|  0|
+|Data Interaction|	           0	        |0	  |1|
+|Material Interaction| 	            1	 |       1	  |0|
+|Spatial interaction|	            0	|        0	  |0|
+
+Explanation:
+                    There is transfer of marble from sub system 1 to sub system 2 and system 3 for colour detec0tion process and marble sorting to its respective lanes.
+There is transfer of data(marbles left in storage) from sub system 1 to sub system 4 for indication of completion(beep).
 
 
 
