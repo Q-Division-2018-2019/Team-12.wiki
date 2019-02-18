@@ -41,10 +41,10 @@
 |Design Idea No.|	Objective|	Score Given|	Justification|
 |---------------|-----------------|-----------------|-----------------|
 |2.	|Sorting|	0	|As our objective is to sort, both the designed concepts  sorts.|
-|	|Portable|	-1	|  As it is heavier and large it can’t be able to move it from one place to other place.|
-|	|Automatic| 	-1	|It is less efficient compared  to our Datum.|
-|	|User-friendly|	-1	|It is less user-friendly.|
-|	|Compact|	+1	|It is properly arranged than our Datum.|
+|	|Portable|	-7	|  As it is heavier and large it can’t be able to move it from one place to other place.|
+|	|Automatic| 	-6	|It is less efficient compared  to our Datum.|
+|	|User-friendly|	-5	|It is less user-friendly.|
+|	|Compact|	+5	|It is properly arranged than our Datum.|
 
 
 
