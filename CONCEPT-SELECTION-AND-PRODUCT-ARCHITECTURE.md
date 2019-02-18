@@ -53,10 +53,10 @@
 |Design Idea No.|	Objective|	Score Given	|Justification|
 |---------------|----------------|----------------------|-------------|
 |    3.      |Sorting|	0	|As our objective is to sort, both the designed concepts  sorts.|
-|	|Portable	|-2	|It is difficult to carry and it may break.|
+|	|Portable	|-14	|It is difficult to carry and it may break.|
 |	|Automatic 	|0	|Both are automatic.|
-|	| User-friendly	|-1	|It is more complicated than our Datum.|
-|	|Compact	|-2	|As the arrangement of the systems is complicated.|
+|	| User-friendly	|-5	|It is more complicated than our Datum.|
+|	|Compact	|-10	|As the arrangement of the systems is complicated.|
 
 
 
@@ -64,9 +64,9 @@
 |Design Idea No.|	Objective	|Score Given	|Justification|       
 |---------------|-----------------------|--------------|--------------|
  |4.|	Sorting|	0	|Same sorting techniques.|
-|	|Portable	|-1	|Bigger in size.|
-|	|Automatic 	|-1	|Some manual control might be needed.|
-|	| User-friendly |+1	|The objects used here are easy to use.|
+|	|Portable	|-7	|Bigger in size.|
+|	|Automatic 	|-6	|Some manual control might be needed.|
+|	| User-friendly |+5	|The objects used here are easy to use.|
 |	|Compact	|0	|Arrangements of the both designs are well.|
 
 
