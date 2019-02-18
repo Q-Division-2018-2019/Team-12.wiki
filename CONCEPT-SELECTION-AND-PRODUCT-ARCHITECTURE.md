@@ -98,6 +98,8 @@ Functions and subfunctions
 |||beep sound.|
 |5.|	Colour Sorting|sense the colour.|
 |||sort accordingly.|
+
+### COMPONENT HIERARCHY
 ![screenshot 4](https://user-images.githubusercontent.com/46948689/52928774-763f0380-3367-11e9-8342-3b2c64e0db23.png)
 
 
