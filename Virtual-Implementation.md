@@ -26,6 +26,9 @@
 ## 3-D Model
 ![2019-04-23 (8)](https://user-images.githubusercontent.com/46932621/56600010-6c5ea880-6615-11e9-9d6b-af585351c9ef.png)
 
+## Flow chart
+
+![Screenshot (7)](https://user-images.githubusercontent.com/46932621/56602444-1987ef80-661b-11e9-8105-6a66053e65fc.png)
 
 # Storage after sorting and base
 ## Bill of materials
