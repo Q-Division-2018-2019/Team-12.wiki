@@ -1,0 +1,41 @@
+# 1.Storage before Sorting
+
+## Bill of Materials
+
+| Sl no | Part name | Material Used | Description about the part | Quantity required | Fabrication process if needed|
+|---|-----------|---------------|----------------------------|-------------------|------------------------------|
+| 1 |Cylinder|PVC pipe| 20-cm length and 8-cm diameter | 1 | -  |
+| 2 |circular lanes | cardboard| 5-mm cardboard|1|-|
+ 
+
+
+# 2. Colour detection unit
+
+## Bill of materials
+| Sl no | Part name | Material Used | Description about the part | Quantity required | Fabrication process if needed|
+|---|-----------|---------------|----------------------------|-------------------|------------------------------|
+|1| Servo motor|- | MG-995 servo motor | 1|-|
+|2|colour sensor|-| RGB colour sensor| 1|-|
+|3| body| foam sheet| 4mm foam sheet,dimensions(10x22cm)|2|drilling |
+
+# Storage after sorting and base
+## Bill of materials
+
+| Sl no | Part name | Material Used | Description about the part | Quantity required | Fabrication process if needed|
+|---|-----------|---------------|----------------------------|-------------------|------------------------------|
+|1|servo motor| -|MG-995 servo|1|-|
+|2|LED|-|red ,blue and green LED| 3|-|
+|3|Separator| Foam Sheet|5mm foam sheet, dimensions(15x7cm)|1| drilling|
+|4|lanes|foam sheet|5mm foam sheet,dimensions(30x15cm)|1|cutting|
+
+
+
+
+
+
+
+
+
+
+
+
