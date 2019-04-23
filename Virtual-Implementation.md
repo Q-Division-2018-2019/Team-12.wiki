@@ -18,6 +18,12 @@
 |2|colour sensor|-| RGB colour sensor| 1|-|
 |3| body| foam sheet| 4mm foam sheet,dimensions(10x22cm)|2|drilling |
 
+## circuit diagram
+
+
+
+
+
 # Storage after sorting and base
 ## Bill of materials
 
