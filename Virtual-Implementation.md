@@ -21,6 +21,7 @@
 ## circuit diagram
 
 
+![2019-04-23 (2)](https://user-images.githubusercontent.com/46932621/56599419-26551500-6614-11e9-8917-39f0ef68ed0a.png)
 
 
 
