@@ -24,6 +24,7 @@
 
 ![2019-04-23 (2)](https://user-images.githubusercontent.com/46932621/56599419-26551500-6614-11e9-8917-39f0ef68ed0a.png)
 
+![2019-04-23 (8)](https://user-images.githubusercontent.com/46932621/56600010-6c5ea880-6615-11e9-9d6b-af585351c9ef.png)
 
 
 # Storage after sorting and base
