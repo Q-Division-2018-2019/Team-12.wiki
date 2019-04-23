@@ -35,7 +35,8 @@
 |3|Separator| Foam Sheet|5mm foam sheet, dimensions(15x7cm)|1| drilling|
 |4|lanes|foam sheet|5mm foam sheet,dimensions(30x15cm)|1|cutting|
 
-
+## circuit diagram
+![2019-04-23 (1)](https://user-images.githubusercontent.com/46932621/56599494-4c7ab500-6614-11e9-9e75-2f9cee703b4b.png)
 
 
 
