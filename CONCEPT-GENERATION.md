@@ -13,6 +13,7 @@ Design a portable marble sorting machine based on colour which is Automatic, use
 |2.   | Coloured Marbles|	2. Indication of colour .|
 |     |                |3. Count the number of  each marbles .|
 
+![2](https://user-images.githubusercontent.com/46882663/57196807-2e02ab00-6f7e-11e9-8b07-d659f2643cfb.PNG)
 
 
 
