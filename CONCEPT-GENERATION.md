@@ -1,7 +1,7 @@
 ### Task 2.1:  Formulate the problem definition by listing objectives, constraints and functions.
 
 Problem definition:
-Design a portable marble sorting machine based on colour which is Automatic, user friendly and compact . Cost of the machine should not exceed Rs.3000, Weight should not exceed 5kg , which sorts 8 items per minute, sorts 4 colours, Stores 10 marbles, radius of 1cm to 2cm and lane should store 10 marbles. Which gives an indication of colour while sorting , count the number of marbles of each colour, store the sorted marbles in the lanes and give an indication on completion.
+Design a portable marble sorting machine based on colour which is Automatic, user friendly and compact . Cost of the machine should not exceed Rs.3000, Weight should not exceed 5kg , which sorts atleast 8 items per minute, sorts 3 colours,  radius of 1cm to 2cm and lane should store 8 marbles. Which gives an indication of colour while sorting ,  store the sorted marbles in the lanes .
 
 
 
@@ -12,7 +12,6 @@ Design a portable marble sorting machine based on colour which is Automatic, use
 |1.   | Ac power supply	|1. Sorts the Marble based on colour.|
 |2.   | Coloured Marbles|	2. Indication of colour .|
 |     |                |3. Count the number of  each marbles .|
-|     |                |	4. Indication on completion .|
 
 ![pic 1](https://user-images.githubusercontent.com/46882663/52529692-9eea4c00-2d1c-11e9-90cc-689a8fd25b57.png)
 
@@ -21,9 +20,7 @@ Design a portable marble sorting machine based on colour which is Automatic, use
 |Sl.no| Function |
 |-----|----------|
 |1. | Indication of colour.|
-|2. |Count the number of each marbles.|
-|3. | Indication on completion.|
-|4. |Stores the marble.|
+|2. |Stores the marble.|
 
 
 
@@ -43,9 +40,8 @@ Design a portable marble sorting machine based on colour which is Automatic, use
 |1.| Colour indication|	LED | 	Display|	Voice|	Receipt|
 |2. |Counting|	Display|	Voice|	Receipt|	Rotating hand|
 |3.|Store  marble|	lanes|	cups|	boxes|	pipes|
-|4.|Indication on completion|	Beep|	LED|	Display|	Voice|
-|5.|  Sorting|	Robotic arm|	Pipe|	slider|	![img_20190213_095415_edit_1 132](https://user-images.githubusercontent.com/46882663/52687132-94c38a00-2f76-11e9-9169-115779068b40.jpg) Separator|
-|6.| Detection of marbles left	| I R Sensor	|Moving card board |	ultra sonic sensor|     Touch sensor|            
+|4.|  Sorting|	Robotic arm|	Pipe|	slider|	![img_20190213_095415_edit_1 132](https://user-images.githubusercontent.com/46882663/52687132-94c38a00-2f76-11e9-9169-115779068b40.jpg) Separator|
+         
 
 ### Draw Concept 1
 
