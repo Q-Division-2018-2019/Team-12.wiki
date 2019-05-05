@@ -79,7 +79,8 @@ According to the PUGH chart, design 1 scores the highest and is the best among t
 
 Functional tree
  
-![pic 6](https://user-images.githubusercontent.com/46882663/52636566-f8a46f00-2ef2-11e9-8929-58fe48c265b4.png)
+![Capture3](https://user-images.githubusercontent.com/46882663/57197105-cc900b80-6f80-11e9-9163-751e45973e67.PNG)
+
 
 
 Functions and subfunctions
