@@ -3,31 +3,28 @@
 ### Users     : Industries
 |  Sl.no   |     Questions such as                          |   These Answers helps designer        |
 |----------|------------------------------------------------|--------------------------------------|
-|1)        |What should be the size of the machine?         |   lxbxh=30cmx26cmx35cm           (c)    |
-|2)        |How many colours should it sort?                |  4 colours                       (c)    | 
+|1)        |What should be the size of the machine?         |   lxbxh=50cmx25cmx35cm           (c)    |
+|2)        |How many colours should it sort?                |  3 colours                       (c)    | 
 |3)	   |Should it have a battery back up?               |    No                                |
 |4)        |What should be the weight of the machine?       |   3kg to 5kg                     (c)    |
 |5)	   |What sorting is expected from the machine?      |     Marbles                      (o)    | 
-|6)	   |What other features are expected?               |   Counting                        (f)  |
+|6)	   |What other features are expected?               |   indication of colour                      (f)  |
 |7)	   |Should the equipment require full time operator?|  No  It should be automatic       (o)   |
 |8)	   |Should it be portable?                          |           Yes                     (o)   |
 |9)       |How should it look?                             |        Good                       (o)   | 
 |10)       |What should be the cost of the machine?         |         upto  Rs 3000             (c)      |
 |11)       |What should be the sorting speed?               | up to 8 marbles per minute            (c)   | 
 |12)       |What age group should use the machine?          |        above 10 years             (c)   | 
-|13)       |Should it indicate the colour?                  |    Yes                            (f)   |
-|14)       |Where Should the Machine store the sorted marbles| in the lanes                     (f)   |
-|15)       |Should it give an indication on completion of sorting | Yes                         (f)   |
-|16)      |What is the size of the marbles you want to sort? |    radius of 1cm to 2cm          (c)   |
-|17)      |How many marbles should it store?   | 10 Marbles (c)                            |
-|18)      |How many marbles should the lane store| 10 Marbles (c) |
+|13)       |Where Should the Machine store the sorted marbles| in the lanes                     (f)   |
+|14)      |What is the size of the marbles you want to sort? |    radius of 1cm to 2cm          (c)   |
+|15)      |How many marbles should the lane store| 8 Marbles (c) |
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
 |Sl.no|   Observation and from Lit. Survey	            |                      Requirements    |
 |-----|-----------------------------------------------------|--------------------------------------|
 |1)   |	Based on the cost of the competating sorting machine in the market.|It should cost up to Rs.3000.|
 |2)   | Based on the weight of the other machines, the weight that can be easily carried.|The machine should lie within 3kg to 5kg.|
-|3)   | Based on the sorting machine in the market size should be compactible.|	LengthxBreadthxHeight should be in the order of 30cmx26cmx35cm.|
+|3)   | Based on the sorting machine in the market size should be compactible.|	LengthxBreadthxHeight should be in the order of 50cmx25cmx35cm.|
 |4)   |	Looking at the other competating sorting products, sorting time should be less.| It should sort 8 marbles per minute.|
 |5)   |	By comparing with other products of sorting in market, will provide good features.|	It should give indication for the colour.| 
 
@@ -65,26 +62,23 @@ _**Problem definition version1.1**_
 ##  1.2 Identify constraints
 1. Cost of the machine should not exceed Rs.3000.
 2. Machine should not exceed 5kg.
-3. Dimensions of the machine should not exceed 30cmx26cmx35cm.
+3. Dimensions of the machine should not exceed 50cmx25cmx35cm.
 4. It should sort 8 items per minute.
-5. It should sort 4 colours.
-6. It should store 10 marbles.
-7. Radius of the marbles should be in the range 1cm to 2cm.
-8. lane should store 10 marbles.
+5. It should sort 3 colours.
+6. Radius of the marbles should be in the range 1cm to 2cm.
+7. lane should store 8 marbles.
 
 _**Problem definition version1.2**_   
-     Design a portable marble sorting machine based on colour which is Automatic, user friendly and compact. Cost of the machine should not exceed Rs.3000, Weight should not exceed 5kg, Dimensions of the machine should not exceed 30cmx26cmx35cm, which sorts 8 items per minute, 4 colours, Stores 10 marbles, radius of 1cm to 2cm and lanes should store 10 marbles.
+     Design a portable marble sorting machine based on colour which is Automatic, user friendly and compact. Cost of the machine should not exceed Rs.3000, Weight should not exceed 5kg, Dimensions of the machine should not exceed 30cmx26cmx35cm, which sorts 8 items per minute, 3 colours, radius of 1cm to 2cm and lanes should store 8 marbles.
 
 
 ## 1.3 Establish functions
 
 
 1. Colour indication.
-2. Counting the number of marbles of each colour.
-3. Store the sorted marble in lanes.
-4. An indication on completion.
-5. Colour Sorting.
+2. Store the sorted marble in lanes.
+3. Colour Sorting.
 
 
 _**Problem definition version1.3**_  
-     Design a portable marble sorting machine  based on colour which is Automatic, user friendly and compact . Cost of the machine should not exceed Rs.3000, Weight should not exceed 5kg , which sorts 8 items per minute, sorts 4 colours, Stores 10 marbles, radius of 1cm to 2cm and lane should store 10 marbles. Which gives an indication of colour while sorting , count the number of marbles of each colour, store the sorted marbles in the lanes and give an indication on completion.  
+     Design a portable marble sorting machine  based on colour which is Automatic, user friendly and compact . Cost of the machine should not exceed Rs.3000, Weight should not exceed 5kg , which sorts 8 items per minute, sorts 3 colours, radius of 1cm to 2cm and lane should store 8 marbles. Which gives an indication of colour while sorting , store the sorted marbles in the lanes.  
