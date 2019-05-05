@@ -93,6 +93,7 @@ Functions and subfunctions
 
 ### COMPONENT HIERARCHY
 
+![Capture2](https://user-images.githubusercontent.com/46882663/57195890-0529e800-6f75-11e9-92d7-8da6067db2e3.PNG)
 
 
 ### Clustering of the Systems.
