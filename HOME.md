@@ -7,7 +7,7 @@
 3.  Vinayak Hatti
 4.  Sumer Singh
 ## Problem Statementt
-   SORTING MACHINE
-Bots are extensiveiy used in every field.Nowadays they are seen in many industries and hence 
+  ### MARBLE SORTING MACHINE
+Bots are extensiveiy used in every field.Nowadays they are seen in many industries and hence marble sorting bots are also used for many purposes too.
 
 
