@@ -32,7 +32,7 @@ Design a portable marble sorting machine based on colour which is Automatic, use
 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
 
 
-![pic 5](https://user-images.githubusercontent.com/46882663/52636308-3e146c80-2ef2-11e9-9b0a-491ab9ad6e02.png)
+
 
 
 ### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions. (You are allowed to use internet to explore means)
