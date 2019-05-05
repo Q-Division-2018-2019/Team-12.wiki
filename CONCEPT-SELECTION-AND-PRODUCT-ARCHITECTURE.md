@@ -105,15 +105,14 @@ Functions and subfunctions
 1. Storage(before sorting)
 1. Colour detection unit
 1. Marbles are stored in respective lanes
-1. Beep
 
 ##    Storage(before sorting)
-|        |Colour detection unit| Marbles are stored in respective lanes|	Beep|
-|------- |---------------------|---------------------------------------|-----|
-|Energy Interaction|	            0	|        0	|  0|
-|Data Interaction|	           0	        |0	  |1|
-|Material Interaction| 	            1	 |       1	  |0|
-|Spatial interaction|	            0	|        0	  |0|
+|        |Colour detection unit| Marbles are stored in respective lanes|	
+|------- |---------------------|---------------------------------------|
+|Energy Interaction|	            0	|        0	| 
+|Data Interaction|	           0	        |0	  |
+|Material Interaction| 	            1	 |       1	  |
+|Spatial interaction|	            0	|        0	  |
 
 Explanation:
                     There is transfer of marble from sub system 1 to sub system 2 and system 3 for colour detec0tion process and marble sorting to its respective lanes.
@@ -122,22 +121,22 @@ There is transfer of data(marbles left in storage) from sub system 1 to sub syst
 
 **## Colour detection unit**
 
-|        |Storage(before sorting)| Marbles are stored in respective lanes|	Beep|
-|------- |---------------------|---------------------------------------|-----|
-|Energy Interaction|	            0	|        0	|  0|
-|Data Interaction|	           0	        |1	  |0
-|Material Interaction| 	            0	 |       0	  |0|
-|Spatial interaction|	            0	|        0	  |0|
+|        |Storage(before sorting)| Marbles are stored in respective lanes|	
+|------- |---------------------|---------------------------------------|
+|Energy Interaction|	            0	|        0	| 
+|Data Interaction|	           0	        |1	  |
+|Material Interaction| 	            0	 |       0	  |
+|Spatial interaction|	            0	|        0	  |
 
 
 **##  Marbles are stored in respective lanes**
 
-|        |Storage(before sorting)| Colour detection unit |	Beep|
-|------- |---------------------|---------------------------------------|-----|
-|Energy Interaction|	            0	|        0	|  0|
-|Data Interaction|	           0	        |0 |0|
-|Material Interaction| 	            0	 |       0	  |0|
-|Spatial interaction|	            0	|        0	  |0|
+|        |Storage(before sorting)| Colour detection unit |	
+|------- |---------------------|---------------------------------------|
+|Energy Interaction|	            0	|        0	|  
+|Data Interaction|	           0	        |0 |
+|Material Interaction| 	            0	 |       0	  |
+|Spatial interaction|	            0	|        0	  |
 
 
 
