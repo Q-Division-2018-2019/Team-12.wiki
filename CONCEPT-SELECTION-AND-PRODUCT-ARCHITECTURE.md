@@ -139,15 +139,3 @@ There is transfer of data(marbles left in storage) from sub system 1 to sub syst
 
 
 
-**##  Beep**
-
-|        |Storage(before sorting)| Colour detection unit |Marbles are stored in respective lanes	|
-|------- |---------------------|---------------------------------------|-----|
-|Energy Interaction|	            0	|        0	|  0|
-|Data Interaction|	           0	        |0 |0|
-|Material Interaction| 	            0	 |       0	  |0|
-|Spatial interaction|	            0	|        0	  |0|
-
-
-
-
