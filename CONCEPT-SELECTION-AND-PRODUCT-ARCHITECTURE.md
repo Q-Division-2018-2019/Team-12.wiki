@@ -97,6 +97,7 @@ Functions and subfunctions
 
 
 ### Clustering of the Systems.
+![Capture1](https://user-images.githubusercontent.com/46882663/57195939-79648b80-6f75-11e9-8595-31bc1bbb1f1d.PNG)
 
 ** Subsystems names**
 
