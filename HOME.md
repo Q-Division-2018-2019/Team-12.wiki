@@ -1,7 +1,13 @@
 # Welcome to the Team-12 wiki!
+### Team Number-12
+### Division-Q
 ## Team members
 1.  Praveen Kotikani
-1.  Vishesh Bhavikatti
-1.  Vinayak Hatti
-1.  Sumer Singh
+2.  Vishesh Bhavikatti
+3.  Vinayak Hatti
+4.  Sumer Singh
+## Problem Statementt
+   SORTING MACHINE
+Bots are extensiveiy used in every field.Nowadays they are seen in many industries and hence 
+
 
