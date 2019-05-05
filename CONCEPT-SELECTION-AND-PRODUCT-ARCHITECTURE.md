@@ -116,7 +116,7 @@ Functions and subfunctions
 
 Explanation:
                     There is transfer of marble from sub system 1 to sub system 2 and system 3 for colour detec0tion process and marble sorting to its respective lanes.
-There is transfer of data(marbles left in storage) from sub system 1 to sub system 4 for indication of completion(beep).
+
 
 
 **## Colour detection unit**
