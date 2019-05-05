@@ -88,16 +88,8 @@ Functions and subfunctions
 |-----|---------|-------------|
 |1.   |Colour indication|Detect the colour.|
 |     |                 |       glow the LED.|
-|2.|Counting the number of marbles of each colour|detect the colour
-|||count the number of marbles  of each colour.|
-|||store the data.|
-|||display.|
-|3.|	Store the sorted marble in lanes.|guides the marbles to the respective lanes|
-|||store.|### 
-|4.|	An indication on completion|sense the remaining marbles.|
-|||beep sound.|
-|5.|	Colour Sorting|sense the colour.|
-|||sort accordingly.|
+|2.|	Store the sorted marble in lanes.|guides the marbles to the respective lanes|
+|3.|	Colour Sorting|sense the colour.|sort accordingly.|
 
 ### COMPONENT HIERARCHY
 ![screenshot 4](https://user-images.githubusercontent.com/46948689/52928774-763f0380-3367-11e9-8342-3b2c64e0db23.png)
