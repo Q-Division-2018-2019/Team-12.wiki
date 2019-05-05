@@ -34,7 +34,6 @@ Design a portable marble sorting machine based on colour which is Automatic, use
 
 
 
-
 ### Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions. (You are allowed to use internet to explore means)
 |Sl .no| Function|	Mean1|	Mean2|	Mean3|	Mean4|
 |------|---------|-----------|-------|-------|-------|
